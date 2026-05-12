@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Propiedades</title>
+    <link rel="stylesheet" href="archivo.css">
+</head>
+<body>
+    <div class="barra-menu">
+        <div class="logo">TuHogar.</div>
+        <ul class="menu-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="propiedades.html" class="activo">Propiedades</a></li>
+            <li><a href="consultas.html">Contacto</a></li>
+        </ul>
+    </div>
+<br>
+    <div class="contenido-central">
+        <h2>Nuestro Catálogo</h2>
+        <p>Explora nuestras mejores oportunidades del mes.</p>
+        <br>
+        <hr>
+        <br>
+        <div class="galeria">
+            <div class="tarjeta" data-tipo="casa" data-hab="3" data-banos="2">
+                <img src="imagenes/mansion.jpg" alt="Casa">
+                <div class="tarjeta-info">
+                    <h3>Mansión Norte</h3>
+                    <p class="precio">$250.000 USD</p>
+                    <p>3 Hab | 2 Baños</p>
+                    <button class="btn-interes" onclick="meInteresa()">Me interesa</button>
+                </div>
+            </div>
+            <div class="tarjeta" data-tipo="depto" data-hab="2" data-banos="1">
+                <img src="imagenes/depto1.jpg" alt="Depto">
+                <div class="tarjeta-info">
+                    <h3>Depto. Central</h3>
+                    <p class="precio">$95.000 USD</p>
+                    <p>2 Hab | 1 Baño</p>
+                    <button class="btn-interes" onclick="meInteresa()">Me interesa</button>
+                </div>
+            </div>
+            <div class="tarjeta" data-tipo="casa" data-hab="2" data-banos="2">
+                <img src="imagenes/casa.jpg" alt="Casa">
+                <div class="tarjeta-info">
+                    <h3>Casa Tranquila</h3>
+                    <p class="precio">$150.000 USD</p>
+                    <p>2 Hab | 2 Baños</p>
+                    <button class="btn-interes" onclick="meInteresa()">Me interesa</button>
+                </div>
+            </div>
+            <div class="tarjeta" data-tipo="depto" data-hab="1" data-banos="1">
+                <img src="imagenes/depto2.jpg" alt="Loft">
+                <div class="tarjeta-info">
+                    <h3>Departamento</h3>
+                    <p class="precio">$70.000 USD</p>
+                    <p>1 Hab | 1 Baño</p>
+                    <button class="btn-interes" onclick="meInteresa()">Me interesa</button>
+                </div>
+            </div>
+            <div class="tarjeta" data-tipo="casa" data-hab="3" data-banos="1">
+                <img src="imagenes/chalet.jpg" alt="Chalet">
+                <div class="tarjeta-info">
+                    <h3>Chalet</h3>
+                    <p class="precio">$180.000 USD</p>
+                    <p>3 Hab | 1 Baño</p>
+                    <button class="btn-interes" onclick="meInteresa()">Me interesa</button>
+                </div>
+            </div>
+            
+        </div>
+
+        <hr>
+        <div class="caja-filtros">
+            <h3>Filtrar búsqueda</h3>
+            <div class="opciones-filtro">
+                <select id="filtro-tipo" class="select-filtro">
+                    <option value="todos">Tipo (Todos)</option>
+                    <option value="casa">Casas</option>
+                    <option value="depto">Departamentos</option>
+                </select>
+                <select id="filtro-hab" class="select-filtro">
+                    <option value="todos">Habitaciones (Todas)</option>
+                    <option value="1">1 Hab</option>
+                    <option value="2">2 Hab</option>
+                    <option value="3">3 Hab</option>
+                </select>
+                <select id="filtro-banos" class="select-filtro">
+                    <option value="todos">Baños (Todos)</option>
+                    <option value="1">1 Baño</option>
+                    <option value="2">2 Baños</option>
+                </select>
+                <button class="boton-primario" onclick="aplicarFiltros()">Aplicar Filtros</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="pie-pagina">
+        <p>TuHogar Inmobiliaria</p>
+    </div>
+    <script src="archivo.js"></script>
+</body>
+</html>

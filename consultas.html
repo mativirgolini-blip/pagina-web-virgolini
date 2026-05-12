@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contacto</title>
+    <link rel="stylesheet" href="archivo.css">
+</head>
+<body>
+    <div class="barra-menu">
+        <div class="logo">TuHogar.</div>
+        <ul class="menu-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="propiedades.html">Propiedades</a></li>
+            <li><a href="consultas.html" class="activo">Contacto</a></li>
+        </ul>
+    </div>
+
+    <div class="contenido-central">
+        <h2>Dejanos tu mensaje</h2>
+        <div class="caja-formulario">
+            <form id="formulario-contacto">
+                <p>Nombre completo:</p>
+                <input type="text" id="nombre" class="input-texto" placeholder="Nombre y Apellido">
+                
+                <p>Correo electrónico:</p>
+                <input type="email" id="correo" class="input-texto" placeholder="@gmail.com">
+                
+                <button type="button" class="boton-primario" style="width: 100%; margin-top: 20px;" onclick="enviarContacto()">Enviar Consulta</button>
+            </form>
+            <p id="mensaje-exito" style="color: green; font-weight: bold; margin-top: 15px; text-align: center;"></p>
+        </div>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>Tu comentario nos ayuda a mejorar dia a dia. Gracias.</p>
+    </footer>
+    <script src="archivo.js"></script>
+</body>
+</html>
