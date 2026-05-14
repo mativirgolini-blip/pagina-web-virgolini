@@ -59,10 +59,12 @@ body {
     align-items: center;
     justify-content: center;
     text-align: center;
-    color: white;
+    color: black;
 }
 
-.hero-texto h1 { font-size: 3rem; margin-bottom: 10px; }
+.hero-texto h1 { font-size: 3rem; 
+    margin-bottom: 10px;
+color: white; }
 
 .contenido-central {
     padding: 50px 5%;

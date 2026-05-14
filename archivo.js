@@ -1,9 +1,6 @@
-// Función Me Interesa
 function meInteresa() {
     alert("¡Gracias por tu interés! Un asesor te contactará pronto.");
 }
-
-// Función Filtros
 function aplicarFiltros() {
     var tipo = document.getElementById("filtro-tipo").value;
     var hab = document.getElementById("filtro-hab").value;
@@ -29,8 +26,6 @@ function aplicarFiltros() {
         }
     }
 }
-
-// Función Formulario
 function enviarContacto() {
     var nom = document.getElementById("nombre").value;
     var mail = document.getElementById("correo").value;
